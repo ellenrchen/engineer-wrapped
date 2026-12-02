@@ -1,0 +1,9 @@
+{
+  "name": "engineer-wrapped",
+  "version": "0.1.0",
+  "description": "Your year coding with Claude Code, Codex and GitHub, as an Instagram carousel and a story page.",
+  "type": "module",
+  "bin": { "engineer-wrapped": "scripts/wrapped.mjs" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
